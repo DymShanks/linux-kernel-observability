@@ -1,0 +1,26 @@
+6.12.117+deb13-cloud-amd64
+{"elapsed_s":0.509128,"window_s":0.509128,"cpu_pct":15.686275,"ctxt_s":119.812595,"tasks_created":3.000000,"available_mib":411.769531,"psi_some10_pct":0.000000,"switches":62.000000,"wake_n":32.000000,"wake_us":472.634781,"sys_n":150.000000,"sys_us":4624.433260,"io_n":3.000000,"io_us":3026.972667,"fork":3.000000,"exec":2.000000,"exit":3.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":4096.000000}
+{"elapsed_s":1.022343,"window_s":0.513215,"cpu_pct":17.000000,"ctxt_s":243.562627,"tasks_created":6.000000,"available_mib":411.746094,"psi_some10_pct":0.000000,"switches":124.000000,"wake_n":65.000000,"wake_us":311.165646,"sys_n":271.000000,"sys_us":5007.555513,"io_n":6.000000,"io_us":1233.263667,"fork":6.000000,"exec":4.000000,"exit":6.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":2048.000000}
+{"elapsed_s":1.530454,"window_s":0.508111,"cpu_pct":12.371134,"ctxt_s":222.392404,"tasks_created":6.000000,"available_mib":411.746094,"psi_some10_pct":0.000000,"switches":113.000000,"wake_n":60.000000,"wake_us":428.995300,"sys_n":269.000000,"sys_us":4858.261494,"io_n":6.000000,"io_us":926.989833,"fork":6.000000,"exec":4.000000,"exit":6.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":4096.000000}
+{"elapsed_s":2.036905,"window_s":0.506450,"cpu_pct":1.980198,"ctxt_s":53.312247,"tasks_created":0.000000,"available_mib":411.746094,"psi_some10_pct":0.000000,"switches":27.000000,"wake_n":14.000000,"wake_us":161.552571,"sys_n":43.000000,"sys_us":18978.114512,"io_n":0.000000,"io_us":null,"fork":0.000000,"exec":0.000000,"exit":1.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":2048.000000}
+{"elapsed_s":2.548712,"window_s":0.511808,"cpu_pct":0.000000,"ctxt_s":35.169468,"tasks_created":0.000000,"available_mib":411.746094,"psi_some10_pct":0.000000,"switches":18.000000,"wake_n":9.000000,"wake_us":700.564444,"sys_n":37.000000,"sys_us":13771.884459,"io_n":0.000000,"io_us":null,"fork":0.000000,"exec":0.000000,"exit":0.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":4096.000000}
+{"elapsed_s":3.057310,"window_s":0.508598,"cpu_pct":0.980392,"ctxt_s":17.695714,"tasks_created":0.000000,"available_mib":411.746094,"psi_some10_pct":0.000000,"switches":9.000000,"wake_n":5.000000,"wake_us":571.292400,"sys_n":37.000000,"sys_us":13701.843351,"io_n":0.000000,"io_us":null,"fork":0.000000,"exec":0.000000,"exit":0.000000,"ring_lost":0.000000,"map_errors":0.000000,"wake_p95_upper_us":2048.000000}
+LKO_STATUS=0
+COST off 1178.3 1212.3 1184.9 860.8 654.9
+COST proc 787.8 709.1 741.6 638.5 736.9
+COST trace 4087.1 4948.0 4087.3 4654.2 4439.2
+COST trace 4696.1 4415.3 4196.0 6281.5 5070.3
+COST proc 1142.1 1010.8 1020.8 1265.7 911.6
+COST off 831.1 722.2 950.7 811.6 921.6
+[   11.439157] reboot: Power down
+switches 353
+fork 15
+exec 10
+exit 16
+wake_n 185
+sys_n 807
+io_n 15
+Trace checks passed
+off 891.2 ns/getpid 0.0 % delta
+proc 849.7 ns/getpid -4.66 % delta
+trace 4546.7 ns/getpid 410.18 % delta
