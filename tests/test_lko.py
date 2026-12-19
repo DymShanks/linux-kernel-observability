@@ -28,10 +28,10 @@ class Collector(unittest.TestCase):
         rows = list(csv.DictReader(run("-n", "1", "-i", "20", "-c").stdout.splitlines()))
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["switches"], "")
-        self.assertEqual(len(rows[0]), 20)
+        self.assertEqual(len(rows[0]), 32)
 
     def test_bad_options(self):
-        for args in (["-i", "9"], ["-g", "0"], ["-n", "-1"], ["-n", "1x"], ["extra"]):
+        for args in (["-i", "9"], ["-g", "0"], ["-n", "-1"], ["-n", "1x"], ["extra"], ["-b","-s","-1"], ["-m","0"], ["-b","-S","-s","39"]):
             with self.subTest(args=args):
                 self.assertEqual(run(*args, check=False).returncode, 2)
 

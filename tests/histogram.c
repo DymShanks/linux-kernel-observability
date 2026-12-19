@@ -11,13 +11,13 @@ int main(void) {
     }
 
     struct totals d = {0};
-    assert(!wake_p95(&d));
+    assert(!p95(&d, RUN_N, RUN_BUCKETS));
     d.v[RUN_N] = 20;
-    d.v[WAKE_BUCKETS + 2] = 19;
-    assert(!wake_p95(&d)); // partial snapshot
-    d.v[WAKE_OVERFLOW] = 1;
-    assert(wake_p95(&d) == 4);
-    d.v[WAKE_BUCKETS + 2]--;
-    d.v[WAKE_OVERFLOW]++;
-    assert(!wake_p95(&d)); // percentile exceeds last finite bucket
+    d.v[RUN_BUCKETS + 2] = 19;
+    assert(!p95(&d, RUN_N, RUN_BUCKETS)); // partial snapshot
+    d.v[RUN_OVERFLOW] = 1;
+    assert(p95(&d, RUN_N, RUN_BUCKETS) == 4);
+    d.v[RUN_BUCKETS + 2]--;
+    d.v[RUN_OVERFLOW]++;
+    assert(!p95(&d, RUN_N, RUN_BUCKETS)); // percentile exceeds last finite bucket
 }

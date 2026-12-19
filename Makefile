@@ -6,7 +6,7 @@ build:
 	mkdir -p $@
 build/probes.bpf.o: src/probes.bpf.c src/metrics.h | build
 	$(CLANG) -O2 -g -target bpf -I/usr/include/$(shell $(CC) -dumpmachine) -Wall -Werror -c $< -o $@
-build/lko: src/main.c src/metrics.h | build
+build/lko: src/main.c src/metrics.h build/probes.bpf.o | build
 	$(CC) $(CFLAGS) $(WARN) $< -o $@ -lbpf
 build/lko-proc: src/main.c src/metrics.h | build
 	$(CC) $(CFLAGS) $(WARN) -DPROC_ONLY $< -o $@

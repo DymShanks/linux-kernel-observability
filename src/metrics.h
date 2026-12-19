@@ -9,15 +9,29 @@ enum metric {
     SYS_NS,
     IO_N,
     IO_NS,
-    LOST,
-    FULL,
+    READY_FAIL,
+    CALL_FAIL,
+    IO_FAIL,
+    REQUEUE_N,
+    REQUEUE_NS,
+    WAKE_N,
+    WAKE_NS,
     WAKE_BUCKETS,
     WAKE_OVERFLOW = WAKE_BUCKETS + 32,
+    RUN_BUCKETS,
+    RUN_OVERFLOW = RUN_BUCKETS + 32,
+    SYS_BUCKETS,
+    SYS_OVERFLOW = SYS_BUCKETS + 32,
     FORK,
     EXEC,
     EXIT,
     METRICS
 };
+struct options {
+    __u32 collector;
+    int syscall_id;
+};
+
 struct totals {
     __u64 v[METRICS];
 };
@@ -53,14 +67,14 @@ static inline unsigned wake_bucket(__u64 ns) {
     return i + (x != 0);
 }
 
-static inline __u64 wake_p95(const struct totals *d) {
-    __u64 n = d->v[RUN_N], seen = 0, bound = 0;
+static inline __u64 p95(const struct totals *d, int count, int first) {
+    __u64 n = d->v[count], seen = 0, bound = 0;
     if (!n)
         return 0;
-    for (int i = WAKE_BUCKETS; i <= WAKE_OVERFLOW; i++) {
+    for (int i = first; i <= first + 32; i++) {
         seen += d->v[i];
-        if (!bound && seen >= n - n / 20 && i != WAKE_OVERFLOW)
-            bound = 1ULL << (i - WAKE_BUCKETS);
+        if (!bound && seen >= n - n / 20 && i != first + 32)
+            bound = 1ULL << (i - first);
     }
     // A snapshot can land between the count and histogram increments.
     return seen == n ? bound : 0;

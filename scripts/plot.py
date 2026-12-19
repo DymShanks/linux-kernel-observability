@@ -8,9 +8,10 @@ from pathlib import Path
 def render(rows):
     if not rows:
         raise ValueError("No JSON samples")
+    syscall = "sys_wall_us" if "sys_wall_us" in rows[0] else "sys_us"
     metrics = [("cpu_pct", "CPU busy", "%"), ("ctxt_s", "Context switches", "/s"),
                ("available_mib", "Available memory", "MiB"),
-               ("wake_us", "Wake to run", "µs"), ("sys_us", "System call", "µs"),
+               ("wake_us", "Wake to run", "µs"), (syscall, "Syscall wall", "µs"),
                ("io_us", "Block request", "µs")]
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="684" viewBox="0 0 960 684">',
            '<rect width="960" height="684" fill="#f1f5f9"/>',
