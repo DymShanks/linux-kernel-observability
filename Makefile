@@ -20,6 +20,19 @@ clean:
 .PHONY: all test clean
 build/cost: tests/cost.c | build
 	$(CC) $(CFLAGS) $(WARN) $< -o $@
-vm: all build/cost
+vm: all build/cost build/contention
 	bash scripts/vm.sh
 .PHONY: vm
+
+build/contention: tests/contention.c | build
+	$(CC) $(CFLAGS) $(WARN) $< -o $@
+
+.PHONY: module vm-driver
+module: | build
+	@test -n "$(KDIR)" || { echo "Set KDIR to the guest kernel build headers"; exit 2; }
+	mkdir -p build/kmod
+	cp kernel/Kbuild kernel/lko_dispatch.c build/kmod/
+	$(MAKE) -C "$(KDIR)" M="$(CURDIR)/build/kmod" W=1 modules
+
+vm-driver: all build/contention build/cost module
+	DRIVER=build/kmod/lko_dispatch.ko bash scripts/vm.sh

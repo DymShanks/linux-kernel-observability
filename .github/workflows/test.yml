@@ -10,3 +10,24 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y clang libbpf-dev libelf-dev
       - run: make all build/cost test
       - run: python3 scripts/plot.py evidence/vm.log build/vm.svg
+  live-guest:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install guest kernel and matching headers
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            build-essential clang libbpf-dev libelf-dev python3 cpio xz-utils busybox-static \
+            linux-image-cloud-amd64 linux-headers-cloud-amd64 pahole kmod \
+            qemu-system-x86 seabios
+      - name: Load the driver and BPF programs inside QEMU
+        shell: bash
+        run: |
+          set -eu
+          release=$(ls /lib/modules | grep -E '^6\.12\..*cloud-amd64$' | sort -V | tail -1)
+          export KERNEL=/boot/vmlinuz-$release KDIR=/lib/modules/$release/build
+          export VIRTIO_BLK_XZ=/lib/modules/$release/kernel/drivers/block/virtio_blk.ko.xz
+          make vm-driver

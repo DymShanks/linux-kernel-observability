@@ -6,104 +6,101 @@
 <g transform="translate(24,90)">
 <rect width="448" height="180" rx="10" fill="white"/>
 <text x="16" y="29" font-weight="bold">CPU busy</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 17.00 %</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 11.88 %</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="55.57323823529411" width="52.69333333333333" height="90.42676176470589" fill="#037c79"><title>15.686 %</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">15.7</text>
-<rect x="93.65333333333334" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>17.000 %</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">17.0</text>
-<rect x="162.98666666666665" y="74.68405105882353" width="52.69333333333333" height="71.31594894117647" fill="#037c79"><title>12.371 %</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">12.4</text>
-<rect x="232.31999999999996" y="134.58474094117648" width="52.69333333333333" height="11.41525905882353" fill="#037c79"><title>1.980 %</title></rect>
-<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">2.0</text>
-<rect x="301.6533333333333" y="146.0" width="52.69333333333333" height="0.0" fill="#037c79"><title>0.000 %</title></rect>
-<text x="328.0" y="166" text-anchor="middle" font-size="11">0.0</text>
-<rect x="370.9866666666667" y="140.34832847058823" width="52.69333333333333" height="5.6516715294117645" fill="#037c79"><title>0.980 %</title></rect>
-<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">1.0</text>
+<rect x="24.32" y="88.83333333333334" width="52.69333333333333" height="57.166666666666664" fill="#037c79"><title>6.931 %</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">6.9</text>
+<rect x="93.65333333333334" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>11.881 %</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">11.9</text>
+<rect x="162.98666666666665" y="69.469067403024" width="52.69333333333333" height="76.530932596976" fill="#037c79"><title>9.278 %</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">9.3</text>
+<rect x="232.31999999999996" y="137.83333333333334" width="52.69333333333333" height="8.166666666666666" fill="#037c79"><title>0.990 %</title></rect>
+<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">1.0</text>
+<rect x="301.6533333333333" y="137.83333333333334" width="52.69333333333333" height="8.166666666666666" fill="#037c79"><title>0.990 %</title></rect>
+<text x="328.0" y="166" text-anchor="middle" font-size="11">1.0</text>
+<rect x="370.9866666666667" y="146.0" width="52.69333333333333" height="0.0" fill="#037c79"><title>0.000 %</title></rect>
+<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">0.0</text>
 </g>
 <g transform="translate(488,90)">
 <rect width="448" height="180" rx="10" fill="white"/>
 <text x="16" y="29" font-weight="bold">Context switches</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 243.56 /s</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 251.40 /s</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="97.7921347185995" width="52.69333333333333" height="48.2078652814005" fill="#037c79"><title>119.813 /s</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">119.8</text>
-<rect x="93.65333333333334" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>243.563 /s</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">243.6</text>
-<rect x="162.98666666666665" y="56.51806321665269" width="52.69333333333333" height="89.48193678334731" fill="#037c79"><title>222.392 /s</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">222.4</text>
-<rect x="232.31999999999996" y="124.54925334665569" width="52.69333333333333" height="21.450746653344318" fill="#037c79"><title>53.312 /s</title></rect>
-<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">53.3</text>
-<rect x="301.6533333333333" y="131.8491924378858" width="52.69333333333333" height="14.150807562114199" fill="#037c79"><title>35.169 /s</title></rect>
-<text x="328.0" y="166" text-anchor="middle" font-size="11">35.2</text>
-<rect x="370.9866666666667" y="138.87994224171345" width="52.69333333333333" height="7.120057758286537" fill="#037c79"><title>17.696 /s</title></rect>
-<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">17.7</text>
+<rect x="24.32" y="112.82587270294806" width="52.69333333333333" height="33.17412729705194" fill="#037c79"><title>85.102 /s</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">85.1</text>
+<rect x="93.65333333333334" y="53.89217342618498" width="52.69333333333333" height="92.10782657381502" fill="#037c79"><title>236.285 /s</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">236.3</text>
+<rect x="162.98666666666665" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>251.401 /s</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">251.4</text>
+<rect x="232.31999999999996" y="134.4684063888056" width="52.69333333333333" height="11.531593611194397" fill="#037c79"><title>29.582 /s</title></rect>
+<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">29.6</text>
+<rect x="301.6533333333333" y="141.38257117009496" width="52.69333333333333" height="4.617428829905049" fill="#037c79"><title>11.845 /s</title></rect>
+<text x="328.0" y="166" text-anchor="middle" font-size="11">11.8</text>
+<rect x="370.9866666666667" y="136.71985584632998" width="52.69333333333333" height="9.280144153670019" fill="#037c79"><title>23.806 /s</title></rect>
+<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">23.8</text>
 </g>
 <g transform="translate(24,286)">
 <rect width="448" height="180" rx="10" fill="white"/>
 <text x="16" y="29" font-weight="bold">Available memory</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 411.77 MiB</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 407.20 MiB</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>411.770 MiB</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">411.8</text>
-<rect x="93.65333333333334" y="48.00557794063688" width="52.69333333333333" height="97.99442205936312" fill="#037c79"><title>411.746 MiB</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">411.7</text>
-<rect x="162.98666666666665" y="48.00557794063688" width="52.69333333333333" height="97.99442205936312" fill="#037c79"><title>411.746 MiB</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">411.7</text>
-<rect x="232.31999999999996" y="48.00557794063688" width="52.69333333333333" height="97.99442205936312" fill="#037c79"><title>411.746 MiB</title></rect>
-<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">411.7</text>
-<rect x="301.6533333333333" y="48.00557794063688" width="52.69333333333333" height="97.99442205936312" fill="#037c79"><title>411.746 MiB</title></rect>
-<text x="328.0" y="166" text-anchor="middle" font-size="11">411.7</text>
-<rect x="370.9866666666667" y="48.00557794063688" width="52.69333333333333" height="97.99442205936312" fill="#037c79"><title>411.746 MiB</title></rect>
-<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">411.7</text>
+<rect x="24.32" y="48.0" width="52.69333333333333" height="98.0" fill="#037c79"><title>407.195 MiB</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">407.2</text>
+<rect x="93.65333333333334" y="48.11939507299631" width="52.69333333333333" height="97.88060492700369" fill="#037c79"><title>406.699 MiB</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">406.7</text>
+<rect x="162.98666666666665" y="48.11939507299631" width="52.69333333333333" height="97.88060492700369" fill="#037c79"><title>406.699 MiB</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">406.7</text>
+<rect x="232.31999999999996" y="48.11939507299631" width="52.69333333333333" height="97.88060492700369" fill="#037c79"><title>406.699 MiB</title></rect>
+<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">406.7</text>
+<rect x="301.6533333333333" y="48.11939507299631" width="52.69333333333333" height="97.88060492700369" fill="#037c79"><title>406.699 MiB</title></rect>
+<text x="328.0" y="166" text-anchor="middle" font-size="11">406.7</text>
+<rect x="370.9866666666667" y="48.11939507299631" width="52.69333333333333" height="97.88060492700369" fill="#037c79"><title>406.699 MiB</title></rect>
+<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">406.7</text>
 </g>
 <g transform="translate(488,286)">
 <rect width="448" height="180" rx="10" fill="white"/>
 <text x="16" y="29" font-weight="bold">Wake to run</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 700.56 µs</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 295.04 µs</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="79.88444284506109" width="52.69333333333333" height="66.11555715493891" fill="#405ab4"><title>472.635 µs</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">472.6</text>
-<rect x="93.65333333333334" y="102.47190837449924" width="52.69333333333333" height="43.528091625500764" fill="#405ab4"><title>311.166 µs</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">311.2</text>
-<rect x="162.98666666666665" y="85.98904774562038" width="52.69333333333333" height="60.01095225437962" fill="#405ab4"><title>428.995 µs</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">429.0</text>
-<rect x="232.31999999999996" y="123.4008628419629" width="52.69333333333333" height="22.5991371580371" fill="#405ab4"><title>161.553 µs</title></rect>
-<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">161.6</text>
-<rect x="301.6533333333333" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>700.564 µs</title></rect>
-<text x="328.0" y="166" text-anchor="middle" font-size="11">700.6</text>
-<rect x="370.9866666666667" y="66.08350455193812" width="52.69333333333333" height="79.91649544806188" fill="#405ab4"><title>571.292 µs</title></rect>
-<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">571.3</text>
+<rect x="24.32" y="117.6175619735041" width="52.69333333333333" height="28.3824380264959" fill="#405ab4"><title>85.450 µs</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">85.4</text>
+<rect x="93.65333333333334" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>295.045 µs</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">295.0</text>
+<rect x="162.98666666666665" y="84.60813015108215" width="52.69333333333333" height="61.39186984891784" fill="#405ab4"><title>184.830 µs</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">184.8</text>
+<rect x="232.31999999999996" y="78.08266556864538" width="52.69333333333333" height="67.91733443135462" fill="#405ab4"><title>204.476 µs</title></rect>
+<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">204.5</text>
+<rect x="301.6533333333333" y="73.92643400240026" width="52.69333333333333" height="72.07356599759974" fill="#405ab4"><title>216.989 µs</title></rect>
+<text x="328.0" y="166" text-anchor="middle" font-size="11">217.0</text>
+<rect x="370.9866666666667" y="108.65708045971627" width="52.69333333333333" height="37.342919540283724" fill="#405ab4"><title>112.427 µs</title></rect>
+<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">112.4</text>
 </g>
 <g transform="translate(24,482)">
 <rect width="448" height="180" rx="10" fill="white"/>
-<text x="16" y="29" font-weight="bold">System call</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 18,978.11 µs</text>
+<text x="16" y="29" font-weight="bold">Syscall wall</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 4,494.99 µs</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="122.12015360148439" width="52.69333333333333" height="23.879846398515607" fill="#405ab4"><title>4624.433 µs</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">4624.4</text>
-<rect x="93.65333333333334" y="120.14177051341422" width="52.69333333333333" height="25.85822948658579" fill="#405ab4"><title>5007.556 µs</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">5007.6</text>
-<rect x="162.98666666666665" y="120.91270135866488" width="52.69333333333333" height="25.087298641335128" fill="#405ab4"><title>4858.261 µs</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">4858.3</text>
-<rect x="232.31999999999996" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>18978.115 µs</title></rect>
-<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">18978.1</text>
-<rect x="301.6533333333333" y="74.88415357971363" width="52.69333333333333" height="71.11584642028637" fill="#405ab4"><title>13771.884 µs</title></rect>
-<text x="328.0" y="166" text-anchor="middle" font-size="11">13771.9</text>
-<rect x="370.9866666666667" y="75.24583485103591" width="52.69333333333333" height="70.75416514896409" fill="#405ab4"><title>13701.843 µs</title></rect>
-<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">13701.8</text>
+<rect x="24.32" y="122.8070962829349" width="52.69333333333333" height="23.1929037170651" fill="#405ab4"><title>1063.795 µs</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">1063.8</text>
+<rect x="93.65333333333334" y="81.23522019654617" width="52.69333333333333" height="64.76477980345383" fill="#405ab4"><title>2970.582 µs</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">2970.6</text>
+<rect x="162.98666666666665" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>4494.990 µs</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">4495.0</text>
+<text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">–</text>
+<text x="328.0" y="166" text-anchor="middle" font-size="11">–</text>
+<text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">–</text>
 </g>
 <g transform="translate(488,482)">
 <rect width="448" height="180" rx="10" fill="white"/>
 <text x="16" y="29" font-weight="bold">Block request</text>
-<text x="432" y="29" text-anchor="end" font-size="13">max 3,026.97 µs</text>
+<text x="432" y="29" text-anchor="end" font-size="13">max 1,306.05 µs</text>
 <path d="M16 146 H432" stroke="#aec3cf"/>
-<rect x="24.32" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>3026.973 µs</title></rect>
-<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">3027.0</text>
-<rect x="93.65333333333334" y="106.0723717516145" width="52.69333333333333" height="39.9276282483855" fill="#405ab4"><title>1233.264 µs</title></rect>
-<text x="120.0" y="166" text-anchor="middle" font-size="11">1233.3</text>
-<rect x="162.98666666666665" y="115.98816519739654" width="52.69333333333333" height="30.011834802603452" fill="#405ab4"><title>926.990 µs</title></rect>
-<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">927.0</text>
+<rect x="24.32" y="48.0" width="52.69333333333333" height="98.0" fill="#405ab4"><title>1306.054 µs</title></rect>
+<text x="50.666666666666664" y="166" text-anchor="middle" font-size="11">1306.1</text>
+<rect x="93.65333333333334" y="80.17274330121383" width="52.69333333333333" height="65.82725669878617" fill="#405ab4"><title>877.285 µs</title></rect>
+<text x="120.0" y="166" text-anchor="middle" font-size="11">877.3</text>
+<rect x="162.98666666666665" y="70.63294284675055" width="52.69333333333333" height="75.36705715324945" fill="#405ab4"><title>1004.423 µs</title></rect>
+<text x="189.33333333333331" y="166" text-anchor="middle" font-size="11">1004.4</text>
 <text x="258.66666666666663" y="166" text-anchor="middle" font-size="11">–</text>
 <text x="328.0" y="166" text-anchor="middle" font-size="11">–</text>
 <text x="397.3333333333333" y="166" text-anchor="middle" font-size="11">–</text>
